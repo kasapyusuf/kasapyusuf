@@ -33,10 +33,7 @@ I turned my dad’s phone into a remote so he could open his favorite channels w
 | <img src="assets/impostor-party.png" width="34" alt=""> [Impostor](https://github.com/kasapyusuf/impostor-party) | Gizli kelimeyi bilmeyen oyuncuyu bul | Find the player who missed the secret word |
 | <img src="assets/werewolf-party.png" width="34" alt=""> [Kurt Adam](https://github.com/kasapyusuf/werewolf-party) | Bir telefon, gizli roller ve oylama | A pass-and-play social deduction game |
 | <img src="assets/tombala.png" width="34" alt=""> [Tombala](https://github.com/kasapyusuf/tombala) | Sesli çekiliş ve paylaşılabilir kartlar | Spoken number calls and shareable cards |
-
-[**Odadan Kaçış**](https://github.com/kasapyusuf/unity-escape-room) · Unity / C#  
-Bir game jam’de ekip olarak geliştirdiğimiz üç dakikalık kaçış oyunu.  
-A three-minute escape room our team built during a game jam.
+| <img src="assets/unity-escape-room.svg" width="34" alt=""> [Odadan Kaçış](https://github.com/kasapyusuf/unity-escape-room) | Üç bulmaca, üç dakika. Unity ile ekipçe geliştirdiğimiz kaçış oyunu | A team-built Unity escape room with three puzzles and a three-minute timer |
 
 ## Atölye · Workshop
 
