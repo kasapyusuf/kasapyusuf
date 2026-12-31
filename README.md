@@ -19,6 +19,7 @@ I turned my dad’s phone into a remote so he could open his favorite channels w
 
 | Proje · Project | Türkçe | English |
 | --- | --- | --- |
+| <img src="assets/sinif-bahcem.svg" width="34" alt=""> [Sınıf Bahçem](https://github.com/kasapyusuf/sinif-bahcem) | Numaralı fidanlarla çevrimdışı sınıf takibi ve hafıza oyunu | Offline classroom garden and memory game |
 | <img src="assets/budget-tracker.png" width="34" alt=""> [Bütçe](https://github.com/kasapyusuf/budget-tracker) | Ev bütçesi ve elektrikli araç giderleri | Household spending and EV costs |
 | <img src="assets/english-classroom.png" width="34" alt=""> [English Classroom](https://github.com/kasapyusuf/english-classroom) | Ders planları, yoklama ve kelime etkinlikleri | Lesson plans, attendance and vocabulary activities |
 | <img src="assets/reels-planner.png" width="34" alt=""> [PulsePlan](https://github.com/kasapyusuf/reels-planner) | Haftalık çekim planı ve ekip görevleri | Weekly filming calendar and team assignments |
@@ -27,6 +28,7 @@ I turned my dad’s phone into a remote so he could open his favorite channels w
 
 | Proje · Project | Türkçe | English |
 | --- | --- | --- |
+| <img src="assets/bilgi-meydani.svg" width="34" alt=""> [Bilgi Meydanı](https://github.com/kasapyusuf/bilgi-meydani) | Telefonla katılınan bilgi yarışması ve iki tek kişilik oyun | Live quiz rooms, a shared screen and two solo games |
 | <img src="assets/turkish-word-game.png" width="34" alt=""> [Kelime Turu](https://github.com/kasapyusuf/turkish-word-game) | Dört seviyede 400 Türkçe kelime | 400 Turkish words across four levels |
 | <img src="assets/impostor-party.png" width="34" alt=""> [Impostor](https://github.com/kasapyusuf/impostor-party) | Gizli kelimeyi bilmeyen oyuncuyu bul | Find the player who missed the secret word |
 | <img src="assets/werewolf-party.png" width="34" alt=""> [Kurt Adam](https://github.com/kasapyusuf/werewolf-party) | Bir telefon, gizli roller ve oylama | A pass-and-play social deduction game |
