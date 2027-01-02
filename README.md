@@ -4,7 +4,7 @@
 
 **Kasap means “butcher” in Turkish.** A *satır* can be a cleaver or a line of code. I build Android and web apps and make games you can play with classmates or friends.
 
-[**Baba Kumanda**](#baba-kumanda)  ·  [Uygulamalar / Apps](#uygulamalar--web-apps)  ·  [Oyunlar / Games](#oyunlar--games)  ·  [Atölye / Workshop](#atölye--workshop)
+[**Baba Kumanda**](#baba-kumanda)  ·  [Uygulamalar / Apps](#uygulamalar--web-apps)  ·  [Oyunlar / Games](#oyunlar--games)
 
 ## Baba Kumanda
 
@@ -43,7 +43,3 @@ I turned my dad’s phone into a remote so he could switch to his favorite chann
 | <img src="assets/werewolf-party.png" width="34" alt=""> [Kurt Adam](https://github.com/kasapyusuf/werewolf-party) | Tek telefonda gizli roller ve oylama | A pass-and-play social deduction game |
 | <img src="assets/tombala.png" width="34" alt=""> [Tombala](https://github.com/kasapyusuf/tombala) | Sesli çekiliş ve paylaşılabilir kartlar | Spoken number calls and shareable cards |
 | <img src="assets/unity-escape-room.svg" width="34" alt=""> [Odadan Kaçış](https://github.com/kasapyusuf/unity-escape-room) | Üç dakika, üç bulmaca. Unity ile ekipçe yaptığımız kaçış oyunu | A team-built Unity escape room with three puzzles and a three-minute timer |
-
-## Atölye · Workshop
-
-[Motoko Superheroes](https://github.com/kasapyusuf/motoko-superheroes) · [İlk Git notlarım / First Git notes](https://github.com/kasapyusuf/first-git-notes)
