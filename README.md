@@ -32,6 +32,11 @@ I turned my dad’s phone into a remote so he could switch to his favorite chann
 | Proje · Project | Türkçe | English |
 | --- | --- | --- |
 | <img src="assets/bilgi-meydani.svg" width="34" alt=""> [Bilgi Meydanı](https://github.com/kasapyusuf/bilgi-meydani) | Telefondan katıldığın canlı bilgi yarışması ve iki solo oyun | Live quiz rooms, a shared screen and two solo games |
+| <img src="assets/gorev-carkim.svg" width="34" alt=""> [Görev Çarkım](https://github.com/kasapyusuf/gorev-carkim) | 40 İngilizce görevle tek başına veya iki takımla oyun | 40 English tasks on a wheel for solo or team play |
+| <img src="assets/nesne-dedektifi.svg" width="34" alt=""> [Nesne Dedektifi](https://github.com/kasapyusuf/nesne-dedektifi) | İngilizce ipuçlarıyla nesne avı | Picture hunts and classroom riddles |
+| <img src="assets/hareket-matriksi.svg" width="34" alt=""> [Hareket Matriksi](https://github.com/kasapyusuf/hareket-matriksi) | Canlandırma ve hareket hafızası | Action prompts and growing memory sequences |
+| <img src="assets/kelime-avcisi.svg" width="34" alt=""> [Kelime Avcısı](https://github.com/kasapyusuf/kelime-avcisi) | 40 çizimle kelime, yazım ve eşleştirme | Vocabulary, spelling and matching with 40 illustrations |
+| <img src="assets/hikaye-kupleri.svg" width="34" alt=""> [Hikâye Küpleri](https://github.com/kasapyusuf/hikaye-kupleri) | Hikâye anlatımı ve cümle bulmacaları | Illustrated story dice and sentence puzzles |
 | <img src="assets/turkish-word-game.png" width="34" alt=""> [Kelime Turu](https://github.com/kasapyusuf/turkish-word-game) | Dört seviyede 400 Türkçe kelime | 400 Turkish words across four levels |
 | <img src="assets/impostor-party.png" width="34" alt=""> [Impostor](https://github.com/kasapyusuf/impostor-party) | Gizli kelimeyi bilmeyen oyuncuyu bul | Find the player who missed the secret word |
 | <img src="assets/werewolf-party.png" width="34" alt=""> [Kurt Adam](https://github.com/kasapyusuf/werewolf-party) | Tek telefonda gizli roller ve oylama | A pass-and-play social deduction game |
