@@ -32,6 +32,7 @@ I turned my dad’s phone into a remote so he could switch to his favorite chann
 | Proje · Project | Türkçe | English |
 | --- | --- | --- |
 | <img src="assets/bilgi-meydani.svg" width="34" alt=""> [Bilgi Meydanı](https://github.com/kasapyusuf/bilgi-meydani) | Telefondan katıldığın canlı bilgi yarışması ve iki solo oyun | Live quiz rooms, a shared screen and two solo games |
+| <img src="assets/alkis.svg" width="34" alt=""> [Alkış!](https://github.com/kasapyusuf/alkis) | Yılın enlerini telefondan oylayın, kazananları TV’de görün | Vote on your phones and reveal the winners on TV |
 | <img src="assets/gorev-carkim.svg" width="34" alt=""> [Görev Çarkım](https://github.com/kasapyusuf/gorev-carkim) | 40 İngilizce görevle tek başına veya iki takımla oyun | 40 English tasks on a wheel for solo or team play |
 | <img src="assets/nesne-dedektifi.svg" width="34" alt=""> [Nesne Dedektifi](https://github.com/kasapyusuf/nesne-dedektifi) | İngilizce ipuçlarıyla nesne avı | Picture hunts and classroom riddles |
 | <img src="assets/hareket-matriksi.svg" width="34" alt=""> [Hareket Matriksi](https://github.com/kasapyusuf/hareket-matriksi) | Canlandırma ve hareket hafızası | Action prompts and growing memory sequences |
