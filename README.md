@@ -16,7 +16,7 @@ I turned my dad’s phone into a remote so he could switch to his favorite chann
 
 **Android 8+** · JointSPACE v1 · Türkçe / English / 简体中文
 
-[Android beta](https://github.com/kasapyusuf/baba-kumanda/releases/tag/v1.0.0-beta.2) · [Türkçe kurulum](https://github.com/kasapyusuf/baba-kumanda/blob/main/docs/README.tr.md) · [English guide](https://github.com/kasapyusuf/baba-kumanda#first-connection) · [Kaynak kod · Source](https://github.com/kasapyusuf/baba-kumanda)
+[Android beta](https://github.com/kasapyusuf/baba-kumanda/releases/tag/v1.0.0-beta.3) · [Türkçe kurulum](https://github.com/kasapyusuf/baba-kumanda/blob/main/docs/README.tr.md) · [English guide](https://github.com/kasapyusuf/baba-kumanda#first-connection) · [Kaynak kod · Source](https://github.com/kasapyusuf/baba-kumanda)
 
 ## Uygulamalar · Web apps
 
